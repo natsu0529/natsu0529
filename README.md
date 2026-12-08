@@ -6,7 +6,7 @@ Alongside my research, I work at Meltly Inc. on the recommender system of Days A
 
 While I am a student, I am open to remote, part-time research positions related to search and reinforcement learning.
 
-[Homepage](https://suzukioff.com/en/) ([日本語](https://suzukioff.com/), [中文](https://suzukioff.com/zh/)) / [LinkedIn](https://www.linkedin.com/in/natsuhiro-suzuki-1b6a90382/) / [Email](mailto:suzuki@suzukioff.com) / [Zenn](https://zenn.dev/natsu529) / [Qiita](https://qiita.com/natsu529)
+[Homepage](https://suzukioff.com/en/) ([日本語](https://suzukioff.com/), [中文](https://suzukioff.com/zh/)) / [LinkedIn](https://www.linkedin.com/in/natsuhiro-suzuki-1b6a90382/) / [Email](mailto:suzuki@suzukioff.com) / [Blog](https://suzukioff.com/blog/)
 
 ## Research
 
