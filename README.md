@@ -26,8 +26,8 @@ These are my main contributions to external projects. The rest are in [this list
 
 ## Software
 
-- [mac-alpha-zero](https://github.com/natsu0529/mac-alpha-zero) ([PyPI](https://pypi.org/project/mac-alpha-zero/)). A Python library for training Connect Four and Othello agents through self-play on Apple Silicon. It implements batched Monte Carlo tree search and Gumbel AlphaZero using MLX. You can play against the released Othello model.
 - [agent-mcts](https://github.com/natsu0529/agent-mcts) ([PyPI](https://pypi.org/project/agent-mcts/)). A harness that makes a coding agent run tree search (MCTS) at test time. Each node is expanded as an independent git worktree and agent session, and UCT searches with the test pass rate as the value.
+- [mlx-alpha-zero](https://github.com/natsu0529/MLX-alpha-zero) ([release](https://github.com/natsu0529/MLX-alpha-zero/releases/latest)). AlphaZero-style self-play training in C++ for Apple Silicon, with batched Monte Carlo tree search and Gumbel AlphaZero on MLX and Metal. A chess model trained for one night (8 hours) on one M5 Mac scores 0.801 with search against Stockfish limited to 1600 Elo. Ported from my Python version, [mac-alpha-zero](https://github.com/natsu0529/mac-alpha-zero), and every module is checked against its outputs.
 
 ## Experience
 
