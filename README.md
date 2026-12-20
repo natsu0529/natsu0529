@@ -1,12 +1,26 @@
 # Natsuhiro Suzuki (鈴木 夏大)
 
-I am a fourth-year undergraduate in the Takenawa Laboratory at Tokyo University of Marine Science and Technology (TUMSAT), where I study search algorithms and reinforcement learning for game AI. I will start the master's program at TUMSAT in April 2027.
+I study search and reinforcement learning for game AI. I’m a fourth-year undergraduate in the Takenawa Laboratory at Tokyo University of Marine Science and Technology (TUMSAT) and will start my master’s there in April 2027.
 
-Alongside my research, I work at Meltly Inc. on the recommender system of Days AI, an AI illustration app, handling most of its machine learning and infrastructure. Since November 2026 I have also been a reinforcement learning research intern at [GHELIA Inc.](https://ghelia.com/)
+I’m a reinforcement learning research intern at [GHELIA](https://ghelia.com/) and work on recommendations for Days AI at Meltly. I’m open to remote, part-time research roles in search and reinforcement learning.
 
-While I am a student, I am open to remote, part-time research positions related to search and reinforcement learning.
+[Homepage](https://suzukioff.com/) ([日本語](https://suzukioff.com/ja/), [中文](https://suzukioff.com/zh/)) / [LinkedIn](https://www.linkedin.com/in/natsuhiro-suzuki-1b6a90382/) / [Email](mailto:suzuki@suzukioff.com) / [Blog](https://suzukioff.com/blog/)
 
-[Homepage](https://suzukioff.com/en/) ([日本語](https://suzukioff.com/), [中文](https://suzukioff.com/zh/)) / [LinkedIn](https://www.linkedin.com/in/natsuhiro-suzuki-1b6a90382/) / [Email](mailto:suzuki@suzukioff.com) / [Blog](https://suzukioff.com/blog/)
+## Selected projects
+
+### [agent-mcts](https://github.com/natsu0529/agent-mcts)
+
+Give a local coding model several tries at a task. Each attempt runs in its own Git worktree. agent-mcts uses tests to pick a patch and can use Monte Carlo tree search to revise promising attempts.
+
+On four small Python tasks, Qwen3.5-9B passed **29% of hidden tests on its first attempt and 43% after five attempts**. Tree search and best-of-five both scored 43% across 40 runs each.
+
+Install with `uv tool install agent-mcts`. [Set up a local model](https://github.com/natsu0529/agent-mcts#local-models-in-five-minutes) · [PyPI](https://pypi.org/project/agent-mcts/) · [Benchmark](https://github.com/natsu0529/agent-mcts/blob/main/bench/README.md#eleventh-measurement-current-models-on-llamacpp) · [Demo (GIF)](https://suzukioff.com/blog/agent-mcts-beta-release/agent-mcts-ui-search.gif)
+
+### [mlx-alpha-zero](https://github.com/natsu0529/MLX-alpha-zero)
+
+I trained an AlphaZero-style chess engine in **eight hours on one M5 Mac**, including six hours of supervised learning and two hours of self-play. Searching candidate moves in parallel cut the time for 512 simulations from **563 ms to 177 ms**. The engine scored 0.734 over 128 games against Stockfish set to 2000 Elo.
+
+[Download the engine and weights](https://github.com/natsu0529/MLX-alpha-zero/releases/latest) · [Measurements and a game](https://suzukioff.com/blog/mlx-alpha-zero-0-2-0-release/) · [Python reference implementation](https://github.com/natsu0529/mac-alpha-zero)
 
 ## Research
 
@@ -14,7 +28,7 @@ I study search algorithms for game AI, and how to improve the quality of their d
 
 In my experiments I reimplement the baselines in my own codebase and compare them under identical conditions. I evaluate win rates over a sufficient number of games and with significance tests. I also send features and fixes to [MiniZero](https://github.com/rlglab/minizero), the training framework I use in my research.
 
-I will list papers on my [homepage](https://suzukioff.com/en/) once they are public.
+I will list papers on my [homepage](https://suzukioff.com/) once they are public.
 
 ## Open source
 
@@ -23,11 +37,6 @@ These are my main contributions to external projects. The rest are in [this list
 - [Fixed a hang when stopping analysis in KataGo](https://github.com/lightvector/KataGo/pull/1319) (lightvector/KataGo #1319). With the reporting interval set to zero, stopping analysis before the first result could freeze the Go engine on macOS. I traced the hang to a loop that never released a mutex and added a minimum wait of 1 ms between retries.
 - [Python bindings for MiniZero environments](https://github.com/rlglab/minizero/pull/13) (rlglab/minizero #13). Made the environments of MiniZero, an AlphaZero / MuZero training framework, usable directly from Python research code. Verified with TicTacToe, Go, and 2048.
 - [Restored Linux CI for the Leela Chess Zero chess engine](https://github.com/LeelaChessZero/lc0/pull/2516) (LeelaChessZero/lc0 #2516). Switched the Linux build to Microsoft’s NuGet package for ONNX Runtime. In a [follow-up PR](https://github.com/LeelaChessZero/lc0/pull/2518), I verified all five Syzygy endgame tablebase tests in CI and checked that the engine returned a move using the ONNX CPU backend.
-
-## Software
-
-- [agent-mcts](https://github.com/natsu0529/agent-mcts) ([PyPI](https://pypi.org/project/agent-mcts/)). A harness that makes a coding agent run tree search (MCTS) at test time. Each node is expanded as an independent git worktree and agent session, and UCT searches with the test pass rate as the value.
-- [mlx-alpha-zero](https://github.com/natsu0529/MLX-alpha-zero) ([release](https://github.com/natsu0529/MLX-alpha-zero/releases/latest)). AlphaZero-style self-play training in C++ for Apple Silicon, with batched Monte Carlo tree search and Gumbel AlphaZero on MLX and Metal. A chess model trained for one night (8 hours) on one M5 Mac scores 0.801 with search against Stockfish limited to 1600 Elo. Ported from my Python version, [mac-alpha-zero](https://github.com/natsu0529/mac-alpha-zero), and every module is checked against its outputs.
 
 ## Experience
 
