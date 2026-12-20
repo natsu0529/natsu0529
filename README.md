@@ -20,9 +20,9 @@ I will list papers on my [homepage](https://suzukioff.com/en/) once they are pub
 
 These are my main contributions to external projects. The rest are in [this list of merged pull requests](https://github.com/search?q=author%3Anatsu0529+is%3Apr+is%3Amerged+is%3Apublic+-user%3Anatsu0529&type=pullrequests).
 
-- [Restored Linux CI for the Leela Chess Zero chess engine](https://github.com/LeelaChessZero/lc0/pull/2516). Switched the Linux build to Microsoft’s NuGet package for ONNX Runtime. In a [follow-up PR](https://github.com/LeelaChessZero/lc0/pull/2518), I verified all five Syzygy endgame tablebase tests in CI and checked that the engine returned a move using the ONNX CPU backend.
-- [Checksum verification for dependencies downloaded by CMake](https://github.com/wang-bin/fvp/pull/381) (wang-bin/fvp #381). Added SHA-256 verification for the native dependency downloaded at build time, which makes builds reproducible. The change also handles cache invalidation, concurrent runs, and recovery from interrupted installs.
+- [Fixed a hang when stopping analysis in KataGo](https://github.com/lightvector/KataGo/pull/1319) (lightvector/KataGo #1319). With the reporting interval set to zero, stopping analysis before the first result could freeze the Go engine on macOS. I traced the hang to a loop that never released a mutex and added a minimum wait of 1 ms between retries.
 - [Python bindings for MiniZero environments](https://github.com/rlglab/minizero/pull/13) (rlglab/minizero #13). Made the environments of MiniZero, an AlphaZero / MuZero training framework, usable directly from Python research code. Verified with TicTacToe, Go, and 2048.
+- [Restored Linux CI for the Leela Chess Zero chess engine](https://github.com/LeelaChessZero/lc0/pull/2516) (LeelaChessZero/lc0 #2516). Switched the Linux build to Microsoft’s NuGet package for ONNX Runtime. In a [follow-up PR](https://github.com/LeelaChessZero/lc0/pull/2518), I verified all five Syzygy endgame tablebase tests in CI and checked that the engine returned a move using the ONNX CPU backend.
 
 ## Software
 
