@@ -36,7 +36,7 @@ These are my main contributions to external projects. The rest are in [this list
 
 - [Fixed a hang when stopping analysis in KataGo](https://github.com/lightvector/KataGo/pull/1319) (lightvector/KataGo #1319). With the reporting interval set to zero, stopping analysis before the first result could freeze the Go engine on macOS. I traced the hang to a loop that never released a mutex and added a minimum wait of 1 ms between retries.
 - [Python bindings for MiniZero environments](https://github.com/rlglab/minizero/pull/13) (rlglab/minizero #13). Made the environments of MiniZero, an AlphaZero / MuZero training framework, usable directly from Python research code. Verified with TicTacToe, Go, and 2048.
-- [Restored Linux CI for the Leela Chess Zero chess engine](https://github.com/LeelaChessZero/lc0/pull/2516) (LeelaChessZero/lc0 #2516). Switched the Linux build to Microsoft’s NuGet package for ONNX Runtime. In a [follow-up PR](https://github.com/LeelaChessZero/lc0/pull/2518), I verified all five Syzygy endgame tablebase tests in CI and checked that the engine returned a move using the ONNX CPU backend.
+- [Restored Linux CI and added runtime checks for Leela Chess Zero](https://github.com/LeelaChessZero/lc0/pull/2516) (LeelaChessZero/lc0 #2516). I fixed the Linux build by switching to Microsoft’s NuGet package for ONNX Runtime. The ONNX CPU benchmark could exit successfully without searching a single node. In [PR #2518](https://github.com/LeelaChessZero/lc0/pull/2518), I added a CI check for this and made all five Syzygy endgame tablebase tests mandatory.
 
 ## Experience
 
