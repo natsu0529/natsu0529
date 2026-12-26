@@ -34,9 +34,9 @@ I will list papers on my [homepage](https://suzukioff.com/) once they are public
 
 These are my main contributions to external projects. The rest are in [this list of merged pull requests](https://github.com/search?q=author%3Anatsu0529+is%3Apr+is%3Amerged+is%3Apublic+-user%3Anatsu0529&type=pullrequests).
 
+- [Added fixed-depth minimax to Leela Chess Zero’s value-head search](https://github.com/LeelaChessZero/lc0/pull/2434) (LeelaChessZero/lc0 #2434). The search supports cancellation and automatically reduces its depth to stay within the node limit. I also [fixed a crash](https://github.com/LeelaChessZero/lc0/pull/2555) triggered by setting `CPuct` to NaN. After [restoring Linux CI](https://github.com/LeelaChessZero/lc0/pull/2516), I [added checks](https://github.com/LeelaChessZero/lc0/pull/2518) to ensure the ONNX CPU benchmark searches at least one node and all five Syzygy tablebase tests run.
 - [Fixed a hang when stopping analysis in KataGo](https://github.com/lightvector/KataGo/pull/1319) (lightvector/KataGo #1319). With the reporting interval set to zero, stopping analysis before the first result could freeze the Go engine on macOS. I traced the hang to a loop that never released a mutex and added a minimum wait of 1 ms between retries.
 - [Python bindings for MiniZero environments](https://github.com/rlglab/minizero/pull/13) (rlglab/minizero #13). Made the environments of MiniZero, an AlphaZero / MuZero training framework, usable directly from Python research code. Verified with TicTacToe, Go, and 2048.
-- [Added fixed-depth minimax to Leela Chess Zero’s value-head search](https://github.com/LeelaChessZero/lc0/pull/2434) (LeelaChessZero/lc0 #2434). The search supports cancellation and automatically reduces its depth to stay within the node limit. I also [fixed a crash](https://github.com/LeelaChessZero/lc0/pull/2555) triggered by setting `CPuct` to NaN. After [restoring Linux CI](https://github.com/LeelaChessZero/lc0/pull/2516), I [added checks](https://github.com/LeelaChessZero/lc0/pull/2518) to ensure the ONNX CPU benchmark searches at least one node and all five Syzygy tablebase tests run.
 
 ## Experience
 
